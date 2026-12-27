@@ -76,7 +76,7 @@ This project implements an automotive wheel-speed, odometer, and basic ABS (whee
 
 | Test | Input Condition | Expected Result | Observed LCD Output | LED (`PC0`) / Buzzer (`PC1`) |
 |---|---|---|---|---|
-| 1 | Steady `250 Hz`, `SW2` closed | Accurate speed & odometer | `V:  42.4 km/h` / `D:  0.016 km` | OFF / OFF |
+| 1 | Steady `250 Hz`, `SW2` closed | Accurate speed & odometer | `V:  42.4 km/h` / `D:  0.199 km` | OFF / OFF |
 | 2 | High rate `500 Hz`, `SW2` closed | Higher speed (`> 60 km/h`) | `V:  84.8 km/h` / `D:  0.039 km` | OFF / OFF |
 | 3 | No pulses (`SW2` open `> 1 s`) | `0.0 km/h`, STOP status | `V:   0.0 km/h` / `STATUS: STOP` | OFF / OFF |
 | 4 | Sudden pulse drop at `84.8 km/h` | ABS Warning + LED & Buzzer | `ABS WARNING!` / `WHEEL LOCK DET.` | ON / ON |
@@ -86,9 +86,9 @@ This project implements an automotive wheel-speed, odometer, and basic ABS (whee
 |---|---|
 | ![Test 2 High Speed 500 Hz](screenshots/test2_high_speed_500hz.png) | ![Test 3 Stop](screenshots/test3_stop_no_pulse.png) |
 
-| Test 4: ABS Wheel Lock (`SW2` Opened at `84.8 km/h`) | Startup Initialization |
+| Test 4: ABS Wheel Lock (`SW2` Opened at `84.8 km/h`) | Complete Proteus 8 Circuit Schematic |
 |---|---|
-| ![Test 4 ABS Wheel Lock](screenshots/test4_abs_wheel_lock.png) | ![Startup Ready](screenshots/startup_ready.png) |
+| ![Test 4 ABS Wheel Lock](screenshots/test4_abs_wheel_lock.png) | ![Proteus 8 Circuit Schematic](screenshots/circuit_diagram.png) |
 
 ## Troubleshooting
 
