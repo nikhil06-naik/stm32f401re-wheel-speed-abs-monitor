@@ -1,0 +1,27 @@
+# STM32CubeIDE / CubeMX generated drivers and build artifacts (keep prebuilt .hex)
+Drivers/
+**/Drivers/
+**/Debug/*
+!**/Debug/*.hex
+**/Release/
+.settings/
+**/.settings/
+.metadata/
+.mxproject
+**/.mxproject
+*.launch
+
+# Proteus 8 backups and local workspace state
+*.pdsbak
+*.pdsprj.*.workspace
+Project Backups/
+Last Loaded *.pdsbak
+Backup Of *.pdsbak
+*.DBK
+*.SDF
+*.LOG
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
